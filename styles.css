@@ -1,0 +1,170 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+	--corner-radius: 10px;
+	--album-art-size: 100px;
+	font-family: "Inter", sans-serif;
+}
+
+#statusContainer {
+	font-style: italic;
+	font-weight: bold;
+	font-size: 30px;
+	width: 400px;
+	max-width: fit-content;
+	text-align: center;
+	background-color: #d12025;
+	color: white;
+	padding: 10px;
+	border-radius: 10px;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	opacity: 0;
+}
+
+#mainContainer {
+	display: flex;
+	position: absolute;
+	height: 110px;
+	margin: 20px;
+	filter: drop-shadow(0px 0px 5px rgba(0, 0, 0, 1));
+	width: 100%;
+	max-width: 550px;
+	bottom: 45%;
+	left: 50%;
+	opacity: 0;
+}
+
+#albumArtBox {
+	background: rgba(0, 0, 0, 0.5);
+	position: relative;
+	border-radius: 50%;
+	overflow: hidden;
+	margin: 0px 8px 0px 0px;
+	aspect-ratio: 1 / 1; /* fuerza proporción cuadrada */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+#albumArtBox img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+#songInfoBox {
+	position: relative;
+	color: white;
+	width: calc(100% - 125px);
+	display: flex;
+	flex-direction: column;
+	flex: 0 1 auto;
+	justify-content: center;
+	z-index: 1;
+	text-shadow: 1px 0.5px 2px rgba(0, 0, 0, 2);
+	overflow: hidden;
+}
+
+#songInfo {
+	background: rgba(0, 0, 0, 0.5);
+	opacity: 0.9;
+	position: relative;
+	border-radius: var(--corner-radius);
+	padding: 0px 20px;
+	height: 100%;
+	overflow: hidden;
+}
+
+#IAmRunningOutOfNamesForTheseBoxes {
+	position: absolute;
+	width: calc(100% - 40px);
+	top: 50%;
+	transform: translateY(-50%);
+}
+
+#backgroundArt {
+	position: absolute;
+	height: 100%;
+	width: 100%;
+	border-radius: var(--corner-radius);
+	overflow: hidden;
+	z-index: -1;
+	opacity: 0.9;
+}
+
+#backgroundImage {
+	filter: blur(20px);
+	position: absolute;
+	width: 140%;
+	top: 50%;
+	left: 50%;
+	transform: translateX(-50%) translateY(-50%);
+}
+
+#artistLabel,
+#songLabel {
+	overflow: hidden;
+	white-space: nowrap;
+	position: relative;
+}
+
+#artistLabel span,
+#songLabel span {
+	display: inline-block;
+	white-space: nowrap;
+	position: relative;
+	will-change: transform;
+}
+
+#artistLabel {
+	font-size: 16px;
+	font-weight: 300;
+	font-style: italic;
+	line-height: 1.45;
+	margin-top: -3px;
+}
+
+#songLabel {
+	font-weight: bold;
+	font-size: 24px;
+	margin-top: 3px;
+	line-height: 1.2;
+}
+
+#progressBg {
+	margin-top: 15px;
+	width: 100%;
+	height: auto;
+	border-radius: 5px;
+	background-color: #1f1f1f;
+}
+
+#progressBar {
+	border-radius: 5px;
+	height: 5px;
+	width: 20%;
+	background-color: #ffffff;
+	margin: 10px 0px;
+}
+
+#times {
+	position: relative;
+	height: 16px;
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 2.2;
+}
+
+#progressTime {
+	position: absolute;
+}
+
+#duration {
+	position: absolute;
+	width: 100%;
+	text-align: right;
+}
